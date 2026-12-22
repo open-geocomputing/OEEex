@@ -1,7 +1,13 @@
 # OEEex documentation
 
-This branch serves the [extension documentation](https://www.open-geocomputing.org/OEEex/) directly from static files. Open `index.html` locally to preview changes. No build is required.
+This branch serves the [extension documentation](https://www.open-geocomputing.org/OEEex/) from static HTML. Open `index.html` locally to preview the site. The layout follows OpenEarthEngineLibrary’s published documentation.
 
-The layout follows OpenEarthEngineLibrary’s `.pages/site.css`. Edit the feature groups and articles in `index.html` together. Keep each article ID stable so links such as `#RunAll` continue to work. The standalone privacy policy is at `privacyPolicy.html`.
+## Edit and rebuild
 
-Before publishing, check search with the slash key, browser history, narrow screens and system dark mode. With JavaScript disabled the full documentation remains readable.
+1. Edit articles and navigation in `_source/docs.html` or the standalone policy in `_source/privacy.html`. Keep article IDs stable for old bookmarks.
+2. Maintain page filenames, titles and descriptions in `_source/build.py`.
+3. Run `python3 _source/build.py` from the repository root and commit the generated HTML and `sitemap.xml` with the sources. The generator uses the Python standard library.
+
+Each guide has a standalone URL, canonical link, Open Graph metadata and JSON-LD. The [sitemap](https://www.open-geocomputing.org/OEEex/sitemap.xml) lists the public URLs. Navigation and article text work without JavaScript. Search, the mobile menu and old fragment links such as `#RunAll` use `doc.js`.
+
+Before publishing, check search with the slash key, browser history, narrow screens and system dark mode.

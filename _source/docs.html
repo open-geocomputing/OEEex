@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-0PQFJ14N61"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+
+		gtag('config', 'G-0PQFJ14N61',{ 'anonymize_ip': true });
+	</script>
+	<meta charset="UTF-8">
+	<!-- metadata -->
+	<link rel="apple-touch-icon" sizes="57x57" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="60x60" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-60x60.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-76x76.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-114x114.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-144x144.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-180x180.png">
+	<link rel="icon" type="image/png" sizes="192x192"  href="/OpenEarthEngineLibrary/favicon_oeel/android-icon-192x192.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/OpenEarthEngineLibrary/favicon_oeel/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="96x96" href="/OpenEarthEngineLibrary/favicon_oeel/favicon-96x96.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/OpenEarthEngineLibrary/favicon_oeel/favicon-16x16.png">
+	<link rel="manifest" href="/OpenEarthEngineLibrary/favicon_oeel/manifest.json">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-TileImage" content="/OpenEarthEngineLibrary/favicon_oeel/ms-icon-144x144.png">
+	<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="doc.css">
+<script defer src="doc.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="home"><div>
+<a class="brand" href="#homePage"><img src="./logo_white.svg" alt="OEEex home"></a>
+<div class="title">Open Earth Engine Extension (OEEex)
+<span>Tools for the Google Earth Engine Code Editor in Chrome and Firefox</span></div>
+<a class="github" href="https://github.com/open-geocomputing/OEEex"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1a11 11 0 0 0-3.5 21.4c.55.1.75-.25.75-.53v-2.1c-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.12a10.5 10.5 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.51.23 2.63.11 2.91.7.77 1.13 1.75 1.13 2.95 0 4.23-2.57 5.16-5.02 5.44.4.34.75 1.01.75 2.04v3.05c0 .29.2.64.76.53A11 11 0 0 0 12 1"/></svg>GitHub</a>
+</div></header>
+<div class="layout">
+<aside>
+<button id="menu" aria-expanded="false" aria-controls="navigation">☰ &nbsp; Browse and search</button>
+<nav id="navigation" aria-label="Documentation">
+<a class="section" href="#homePage"><svg viewBox="0 0 24 24"><path d="M5 3h15v18H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm-2 16q0-2 2-2h15M8 8h7M8 12h5"/></svg>Documentation</a>
+<div class="tree">
+<label hidden id="searchBox"><input id="search" type="search" placeholder="Search features…" aria-label="Search features"><kbd>/</kbd></label>
+<div role="status"></div>
+<details><summary>Code editor<small>8</small></summary>
+  <a href="#shortcuts">Shortcuts</a>
+  <a href="#EditorFont">Editor font</a>
+  <a href="#NightMode">Night mode</a>
+  <a href="#jsonCopy">Copy JSON</a>
+  <a href="#ErrorConsoleHeader">Error in console header</a>
+  <a href="#OpenScriptInNewTab">Open script in new tab</a>
+  <a href="#externalDocLink">External documentation</a>
+  <a href="#InsertFunctionSignature">Insert function signature</a>
+</details>
+<details><summary>Coding tools<small>4</small></summary>
+  <a href="#AI">AI</a>
+  <a href="#Plotly">Plotly</a>
+  <a href="#Python">Python</a>
+  <a href="#OEEL-Caching">OEEL caching</a>
+</details>
+<details><summary>Tasks and assets<small>2</small></summary>
+  <a href="#RunAll">Run All!</a>
+  <a href="#ManifestUpload">Manifest upload</a>
+</details>
+<details><summary>Legacy features<small>3</small></summary>
+  <a href="#AutomaticExport">Automatic export</a>
+  <a href="#AssetsAvailability">Assets availability</a>
+  <a href="#PlanetLab">PlanetLab image management</a>
+</details>
+</div>
+<a class="section" href="#About"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v1"/></svg>About</a>
+</nav></aside>
+<main id="content" tabindex="-1">
+<article id="homePage">
+<h1>Get started with OEEex</h1>
+<p>Install the extension in your browser, then refresh any open <a href="https://code.earthengine.google.com/">Earth Engine Code Editor</a> tabs.</p>
+<div class="stores">
+  <a href="https://chrome.google.com/webstore/detail/dhkobehdekjgdahfldleahkekjffibhg">Add to Chrome</a>
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/oeeex/">Add to Firefox</a>
+</div>
+<h2>Set up your editor</h2>
+<p>Open the extension’s options from your browser to choose which features to enable. Customize <a href="#shortcuts">keyboard shortcuts</a>, adjust the <a href="#EditorFont">editor font</a> or switch to <a href="#NightMode">night mode</a>.</p>
+<h2>Work with scripts and data</h2>
+<ul>
+  <li>Run <a href="#Python">Python scripts</a> and build interactive charts with <a href="#Plotly">Plotly</a>.</li>
+  <li>Import files with a <a href="#ManifestUpload">manifest</a> and launch pending tasks with <a href="#RunAll">Run All!</a></li>
+</ul>
+</article>
+<article id="shortcuts">
+<h1>Code editor shortcuts</h1>
+<h2>Description</h2>
+<p>This functionality permits the overriding of some shortcuts within the code editor. If you're using a Mac, a selection has been pre-configured for your convenience (⌘+S, ⌘+Enter ...). Please feel free to modify these in the extension <a href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/options.html">options page</a>.</p>
+<h2>How to Use It?</h2>
+<p>Set the shortcuts in the extension options and use them.</p>
+<h2>How Was It Implemented?</h2>
+<p>This feature was implemented by modifying the shortcut configurations in the <a href="https://ace.c9.io/#nav=howto">code editor</a></p>
+</article>
+<article id="RunAll">
+<h1>Run All!</h1>
+<h2>Description</h2>
+<p>A single button that starts all the tasks present in the task manager.</p>
+<h2>How to Use It</h2>
+<p>To use it, run a set of tasks and the button will appear. Simply press it and the tasks will start running.</p>
+<h2>Implementation</h2>
+<p>The extension simulates a ctl/cmd+click on all tasks.</p>
+</article>
+<article id="NightMode">
+<h1>Night Mode</h1>
+<h2>Description</h2>
+<p>This extension introduces a dark theme.</p>
+<h2>How to Use It</h2>
+<p>To use it, simply select the mode you want with the logo in the upper right corner. For automatic mode based on your browser or system, double-click the logo or select the mode in the <a href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/options.html">options page</a>.
+	<br>
+	All Earth Engine tabs open in the same browser are linked. Changing the mode in one tab will change it in the others. Popups are designed for immediate interaction and therefore require your full attention. They have a white background to keep you alert 😆.
+</p>
+<h2>Implementation</h2>
+<p>The dark mode was implemented by using a standard dark theme for the ACE code editor and by changing the color of the rest of the interface. A new "dark" class was added that makes some CSS modifications. The extension background manages communication between each open tab using a communication port and message exchange. This allows the mode to be synced and your preferences to be stored.</p>
+</article>
+<article id="OEEL-Caching">
+<h1>OEEL Caching</h1>
+<h2>Description</h2>
+<p>OEEL caching provides a 1-hour cache for files from the <a href="https://www.open-geocomputing.org/OpenEarthEngineLibrary">Open Earth Engine Library</a>. This reduces the execution time when using the library and cannot be disabled.</p>
+<h2>How to Use It?</h2>
+<p>If you use the OEEL library, you don't need to do anything as it will automatically use the cache.</p>
+<h2>How Was It Implemented?</h2>
+<p>This feature was implemented through a redirection of specific OEEL files. Requests are redirected to <code>proxy-oeel-code.open-geocomputing.org</code>, which responds with the file and the appropriate cache header.</p>
+</article>
+<article id="ManifestUpload">
+<h1>Manifest Upload</h1>
+<h2>Description</h2>
+<p>Manifest upload allows you to drag and drop one or more GeoTIFFs with their manifest and have it ingested directly.</p>
+<h2>How to Use It?</h2>
+<p>To use this feature, begin by creating a manifest using the guidelines found <a href="https://developers.google.com/earth-engine/guides/image_manifest">here</a>, with the key difference being the use of a local relative Unix-style file path instead of a gs:// address, ensuring it does not include ".." for parent directory navigation. Store the <code>manifest.json</code> file in a designated folder, such as <code>myUploadFolder</code>, with your GeoTIFFs (or zip for tables), which can be organized into subfolders. Drag and drop this folder onto the upload icon in the asset tab to initiate the upload, where you can monitor its progress in the task tab. If your data originates from URLs, it will be processed through your computer. For table uploads, incorporate <code>table:true</code> into your manifest to indicate vector data. From version <code>1.8.0</code> onwards, uploads will be associated with the currently active cloud project.
+</p>
+<h2>How Was It Implemented?</h2>
+<p>The extension requests a GS upload link from Google, then the files are uploaded and the addresses in the manifest are replaced with the newly-obtained gs:// addresses. Finally, the manifest is submitted to GEE. For remotely available data (http(s)://), the data is first downloaded in the browser, temporarily stored, and uploaded following the same approach as for local files. The server must allow requests from <code>https://code.earthengine.google.com</code> or else the browser protection will cancel the request.
+</p>
+</article>
+<article id="AutomaticExport">
+<h1>Automatic Export</h1>
+<h2 class="deprecated">Deprecated</h2>
+<p>This feature was extremely complex to keep stable and it was challenging to manage all the required scenarios for export. It is recommended to use the <a href="#RunAll">"Run All" task</a> as the primary alternative.</p>
+<h2>Description</h2>
+<p>This feature allows you to export an image, image collection, table, or video without having to press any buttons in the asset tab. However, to save our planet, always double-check that you really need to export a complete collection.</p>
+<h2>How to Use It</h2>
+<p>This is an in-built Open Earth Engine Library (OEEL) feature. Simply use the appropriate <code>oeel.Export.ImageCollection.*</code> function. You can find an example <a href="https://code.earthengine.google.com/e5b02449a64ed026cff510b2571bd4fc?noload=true">here</a>.</p>
+<h2>Implementation</h2>
+<p>This was a challenging feature to implement! A communication was established between the running code and the extension through console printing. If the functionality is disabled or the extension is not installed, weird messages may appear in the console, but the code can still be executed. This communication instructs the extension on what to do.</p>
+</article>
+<article id="AssetsAvailability">
+<h1>Assets Availability (temporarily disabled)</h1>
+<h2 class="disabled">Disabled</h2>
+<p>This feature was temporarily disabled but will be restored as soon as possible.</p>
+<h2>Description</h2>
+<p>It checks if assets are publicly available when sharing a script. This is only a check and does NOT change assets or repository permissions.</p>
+<h2>How to Use It?</h2>
+<p>To use it, simply click "Get Link" or "Copy Script Path." If you choose "Copy Script Path," it will also check if the repository is public to allow another user to view the content.</p>
+<h2>How Was It Implemented?</h2>
+<p>The script and environment header are statically checked to detect all used assets, and the list of these assets is sent to an external service that checks their public availability.
+	<br><u>Limitation:</u> Assets with dynamically-created names cannot be checked.
+</p>
+</article>
+<article id="InsertFunctionSignature">
+<h1>Insert Function Signature</h1>
+<h2>Description</h2>
+<p>
+	This feature allows you to add a function signature from the documentation to the code script with a single click.
+</p>
+<h2>How to Use It</h2>
+<p>
+	To use it, go to the documentation tab, search for the function that interests you, and click on the arrow. The function will be imported with the dictionary styling. Optional arguments are commented, and the default value is added as the default value 😄.
+</p>
+<h2>Implementation</h2>
+<p>
+	This function requests two files from Earth Engine that contain the function signature. Upon clicking, the signature is generated and imported into the editor.
+</p>
+</article>
+<article id="OpenScriptInNewTab">
+<h1>Open Script in New Tab</h1>
+<h2>Description</h2>
+<p>
+	This feature allows you to open a selected script in a separate browser tab.
+</p>
+<h2>How to Use It</h2>
+<p>
+	To use it, simply double-click on the script.
+</p>
+<h2>Implementation</h2>
+<p>
+	This feature intercepts clicks on a script. If a second click is close enough in time, it will open the script in a separate tab. Otherwise, it will emulate the default behavior.
+</p>
+</article>
+<article id="Plotly">
+<h1>Plotly Figures</h1>
+<h2>Description</h2>
+<p>
+	This feature allows you to use Plotly figures directly in the code editor as a widget, in the console or in the map. If you plan to use this feature in a deployed EEApp, keep in mind that your users will need to use the extension, or you will need to make a custom deployment and self-host your app.
+</p>
+<h2>How to Use It</h2>
+<p>
+	The easiest way is to use the <a href="https://www.open-geocomputing.org/OpenEarthEngineLibrary/#.plotly.plot">Open Earth Engine Library interface</a>.
+	This interface allows for interactivity between the plot and Earth Engine as well.
+	Any Plotly figure can be used, even 3D graphs, but it requires some extra work.
+	<br>
+	<br><u>Some examples:</u>
+	<ul id="examplesList"><li><a class="linkExample" href="https://code.earthengine.google.com/?scriptPath=users/OEEL/examples:2dHistogram" target="_blank">2dHistogram</a></li><li><a class="linkExample" href="https://code.earthengine.google.com/?scriptPath=users/OEEL/examples:customPlotly" target="_blank">customPlotly</a></li><li><a class="linkExample" href="https://code.earthengine.google.com/?scriptPath=users/OEEL/examples:plotlyScatterPlot" target="_blank">plotlyScatterPlot</a></li></ul>
+</p>
+<h2>Implementation</h2>
+<p>
+	When a plot is needed, an input box (<code>ui.Textbox()</code>) with specific properties is created and detected by the extension, which then hides it and adds the expected Plotly plot. The input box is used to communicate between the plot and the EE code.
+</p>
+</article>
+<article id="EditorFont">
+<h1>Editor Font Settings</h1>
+<h2>Description</h2>
+<p>
+	This feature allows you to customize the font used in the code editor.
+</p>
+<h2>How to Use It</h2>
+<p>
+	Go to the extension <a target="_blank" href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/options.html">options</a> page and set the font according to your preference. Then reload the code editor page.
+</p>
+<h2>Implementation</h2>
+<p>
+	The default settings are simply overwritten based on your choice.
+</p>
+</article>
+<article id="jsonCopy">
+<h1>Copy JSON from the console</h1>
+<h2>Description</h2>
+<p>
+	This feature allows you to directly copy a computed JSON from the console
+</p>
+<h2>How to Use It</h2>
+<p>
+	Simply double click on the JSON display button in the console.
+</p>
+<h2>Implementation</h2>
+<p>
+	This feature adds an event listener to the JSON display button and subsequently copies the displayed JSON data to the clipboard.
+</p>
+</article>
+<article id="externalDocLink">
+<h1>Add a link to the external documentation (with examples)</h1>
+<h2>Description</h2>
+<p>
+	This feature allows you to add a small link button to open the external documentation with examples.
+</p>
+<h2>How to Use It</h2>
+<p>
+	Click on the button.
+</p>
+</article>
+<article id="ErrorConsoleHeader">
+<h1>Error in console header</h1>
+<h2>Description</h2>
+<p>
+	Have you ever found yourself losing precious time troubleshooting in the "Inspector" mode because the console's error messages weren't visible? This issue is now resolved! This feature enhances user experience by changing the color of the console button in the header to red whenever an error is fired. Thus, even when you're using the Inspector, you're promptly alerted to errors, preventing unnecessary delays in debugging.
+</p>
+<h2>How to Use It</h2>
+<p>
+	Nothing just to keep activated in the <a target="_blank" href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/options.html">options</a>.
+</p>
+<h2>Implementation</h2>
+<p>
+	Every message displayed in the console is analyzed to determine if it's an error, and if necessary, the header color is adjusted accordingly.
+</p>
+</article>
+<article id="Python">
+<h1>Python</h1>
+<div class="message is-primary">
+	<div class="message-body">
+		This feature is presently only functional with version 1.7.5 or later of the Chrome extension (please update if necessary). Furthermore, it requires manual activation in the <a target="_blank" href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/options.html">extension options</a>.
+	</div>
+</div>
+<h2>Description</h2>
+<p>
+	This feature allows to use and import Python code.
+</p>
+<h2>How to Use It</h2>
+<p>
+	You can use Python, simply start a file with a <code>#</code>.
+	You can run a Python code using <a target="_blank" href="https://www.open-geocomputing.org/OpenEarthEngineLibrary/#.Python.run"><code>oeel.Python.run(sourceCode[,{variableDictionary}[,extraPackageList]])</code></a>
+	You can import a Python script using <a target="_blank" href="https://www.open-geocomputing.org/OpenEarthEngineLibrary/#.Python.require"><code>oeel.Python.require(path[,extraPackageList])</code></a> in much the same way you would with the <code>standard require(path)</code>. Any function declared in the Python file can be accessed. Each call to <code>oeel.Python.require</code> and each run exists within its own separate Python pseudo-environment, ensuring that any coding errors or exceptions do not propagate. Nonetheless, cross-communication between these isolated environments is not possible.
+	<br>
+	It's worth noting that there's no need to import <code>ee</code> or <code>oeel</code>.
+</p>
+<h2>Functionality</h2>
+<div>
+	<ul>
+		<li>
+			You can import a single Python file in JavaScript with <a target="_blank" href="https://www.open-geocomputing.org/OpenEarthEngineLibrary/#.Python.require"><code>oeel.Python.require</code></a>.
+		</li>
+		<li>
+			You can run Python code (provided as a string) from JavaScript with <a target="_blank" href="https://www.open-geocomputing.org/OpenEarthEngineLibrary/#.Python.run"><code>oeel.Python.run</code></a>.
+		</li>
+		<li>
+			You can directly run Python code from the code editor. It needs to start with <code>#</code>.
+		</li>
+		<li>
+			You can select extra packages to install using the <code>pks</code> parameter from JavaScript, or request it with a special comment like <code># requirements: firstPackage, secondPackage</code> or the shorter version <code># req: thirdPackage</code>. These comments can be placed anywhere in the code. ⚠️ Packages are cached between runs, but if a package needs to be installed, the code execution will restart after installation.
+			<br>
+			You can add packages stored on Earth Engine simply using their EE path, like for the JavaScript require, <code>users/userName/repoName:filePath/inTheRepo</code>. They can be used with Python import using a dot separator, e.g., <code>import users.userName.repoName.filePath.inTheRepo</code>. If you forget to import the package, a synchronous download will occur. (This is significantly slower.)
+		</li>
+		<li>
+			You can use JavaScript code in Python with <code>oeel.requireJS(path)</code>.
+		</li>
+		<li>
+			You can use all pure Python libraries, and all those supported <a target="_blank" href="https://pyodide.org/en/stable/usage/packages-in-pyodide.html">by Pyodide</a>, such as numpy, matplotlib, pyproj, or scikit-learn. Matplotlib will display the figure in the console.
+		</li>
+		<li>
+			You can run Export tasks as you could in JavaScript.
+		</li>
+		<li>
+			You can interact with the Map to add layers etc., as you would do in JavaScript. However, UI elements are not present due to the absence of use cases.
+		</li>
+	</ul>
+</div>
+
+
+
+<h2>Limitations</h2>
+<div>
+	<ul>
+		<li>
+			Upon first invoking Python, a few seconds (typically 5-7 seconds) are required to initialize the associated environment. This initialization can only be conducted asynchronously, thereby necessitating a fresh execution of the code. Although it's feasible to trigger Python's loading automatically upon opening the code editor, this would result in a temporary freeze of the browser for those 5 to 7 seconds.
+		</li>
+		<li>
+			A Python function cannot be transferred to JavaScript, implying that a function itself cannot be returned as a result of another function if called from JavaScript. Similarly, while a JavaScript function can be used as an input to a Python function without any issues, this Python function cannot accept another Python function as one of its inputs.
+		</li>
+		<li>
+			<code>Export.*</code> functions are mapped directly to the code editor and thus, they cannot be a task cannot be invoked from Python. Consequently, functions like <code>start()</code> or <code>status()</code> cannot be called from Python.
+		</li>
+		<li>
+			The <code>ui.*</code> functions are not mapped to Python. In fact, the use of Python requires this specific extension. Therefore, employing Python for application development is not recommended.
+		</li>
+		<li>
+			Matplotlib can only result in static figures. If you need some interactivity rely on <a href="#Plotly">Plotly</a>.
+		</li>
+		<li>
+			Imported files are cached and therefore are not reloaded for new runs. Consequently, any changes made between new runs will not take effect. Although reloading the page resolves this issue, it is suboptimal for the development of such packages. We are currently considering potential solutions.
+		</li>
+	</ul>
+</div>
+<h2>Example</h2>
+<p>
+	<a target="_blank" href="https://code.earthengine.google.com/40e272744f01807275d444816cd9b975">Python script example</a>
+	<br>
+	<a target="_blank" href="https://code.earthengine.google.com/9b1ce46b976104f2833c91c05b21451e">JS calling script</a>
+</p>
+<h2>Implementation</h2>
+<p>
+	The current approach is a result of multiple trials and is possibly the best solution identified so far. It utilizes <a target="_blank" href="https://pyodide.org/en">Pyodide</a>, a Python interpreter compiled in WebAssembly for browser usage.
+	<br>
+	A modified version of the <code>earthengine-api</code> package, which doesn't require initialization, enables all Earth Engine operations. In addition, functions like <code>print()</code>, <code>Map.*</code>, <code>Export.*</code>, and the JavaScript version of <code>require()</code> (which can be accessed as <code>oeel.requireJS()</code>) along with some more exotic <code>ee.data.*</code> functions, are forwarded to the Code Editor.
+</p>
+</article>
+<article id="PlanetLab">
+<h1>PlanetLab Image Management</h1>
+<h2 class="deprecated">Deprecated</h2>
+<p>This feature was disabled due to the complexity of maintenance and the poor upkeep on the Planet side of their EE API, which has been plagued by bugs since the start.</p>
+<h2>Description</h2>
+<p>This feature allows you to search, order, and transfer PlanetLab imagery directly from GEE.</p>
+<h2>How to Use It?</h2>
+<p>To use it, activate the feature in the <a target="_blank" href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/options.html">extension options page</a>, set up your account (if you log in, the API key will be retrieved automatically for you), set the path to your Planet imagery collection (this is required to remove already-available assets from the results list), and select the API version you want to use.
+	<br>
+	<ul>
+		<li>APIv1 is available to everyone but will not be maintained anymore and may be removed in the future. It requires the data to be transmitted through your computer. A good internet connection is critical, and the computer with the page must remain open. When you search, images that have already been ingested are automatically removed from the result list. To download, select the image and press "Download" or double-click on the image. Once an image is set for download, it will take up to 20 minutes for activation (computation of the image on the Planet side) before the download can start. If you select multiple images, they will all be activated in parallel.
+		</li>
+		<li>
+			APIv2 is available if you have paid quota, but it is unclear who can use it🤔. With APIv2, Planet will manage the ingestion in GEE for you once the order is placed👏. Normally, already ingested data are not displayed in the results, but ordered and not yet ingested data will be displayed. Be careful not to order the same data twice.
+		</li>
+	</ul>
+	Check <a target="_blank" href="https://code.earthengine.google.com/1aecca066392dc64d48aa07f6cfe6f16">this example</a> to get started.
+</p>
+<h2>Advice</h2>
+<p>Once you've finished setting up, start with a single image to make sure everything works as expected before moving on to more downloads.</p>
+<h2>How Was It Implemented?</h2>
+<p>A very long story for a day when I am motivated.</p>
+</article>
+<article id="AI">
+<h1>AI</h1>
+<h2>Description</h2>
+<p>
+	This is an AI-LLM assistant.
+</p>
+<h2>How to Use It</h2>
+<p>
+	Activate the AI module in the
+	<a target="_blank" href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/options.html">
+		options page
+	</a>.<br>
+	Setup the module in the
+	<a target="_blank" href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/ai.html">
+		page.
+	</a>.
+</p>
+<p>
+	Select your preferred LLM provider and model—OpenAI, Gemini, or Ollama. ⚠️ And you API_Key!
+	<br>All interfaces use structured output, so the selected model must support this format.
+</p>
+<p>
+	You can set a custom prompt using the following variables:
+	<code>${prompt}</code>, <code>${code}</code>, <code>${selectedCode}</code>, and <code>${errors}</code>.
+</p>
+<p>
+	Each function should return a structured output:
+</p>
+<ul>
+	<li><strong>Code Generation:</strong> <code>{ explanation, code }</code></li>
+	<li><strong>Explanation:</strong> <code>{ explanations: [{ code_line, comment }] }</code></li>
+	<li><strong>High-Level Explanation:</strong> <code>{ explanation }</code></li>
+	<li><strong>Code Alteration:</strong> <code>{ explanation, code | patch }</code>
+		(For patches, the output should be structured as a diff patch.)
+	</li>
+	<li><strong>Error Correction:</strong> <code>{ explanation, patch }</code></li>
+</ul>
+
+<!-- <h2>Implementation</h2>
+<p>
+
+</p> -->
+</article>
+<article id="About">
+<h1>Goals and Principles</h1>
+<a target="_blank" href="/"><img src="/images/digitalWorld.gif" style="width: 140px; float: left; margin-right: 10px; filter: brightness(200%);"></a>
+<p>The Open Earth Engine Extension (OEEex) is part of the <a href="/" target="_blank">open geocomputing initiative</a>. Its goal is to provide Google Earth Engine (GEE) users with free and open extensions that offer missing features. Some of the code required many hours of design and debugging.</p>
+<h2>Origins</h2>
+<a target="_blank" href="https://unil.ch"><img src="https://www.unil.ch/modules/unil-core/img/unil-logo.svg" style="height:60px; float: left; margin-right: 10px;"></a>
+<p>The project originates from an extension developed by Mathieu Gravey during his PhD for use by the <a href="https://www.unil.ch/idyst/en/home.html" target="_blank">Institute of Earth Surface Dynamics at the University of Lausanne</a>. It started as a way to search for and automatically transfer Planet images to Google Earth Engine and became the platform for many small added features. After the <a href="https://earthoutreachonair.withgoogle.com/events/geoforgood21" target="_blank">Geo for Good 2021</a> event, it became clear that the extension should be shared with the community. <a target="_blank" href="https://www.uu.nl/en"><img src="https://www.uu.nl/themes/custom/corp/src/images/uu-logo-en.svg" style="height:60px; float: right; margin-left: 10px;"></a>The extension was redesigned and improved during the time at <a target="_blank" href="https://www.uu.nl/en">Utrecht University</a>. Now it's maintained by the <a href="https://www.oeaw.ac.at/en/igf/research/digital-landscape" target="_blank">Digital Landscape</a> group at the <a href="https://www.oeaw.ac.at/en/igf/home" target="_blank">Institute For Interdisciplinary Mountain Research</a> <a href="https://www.oeaw.ac.at/en/igf/home" target="_blank"><img src="https://www.oeaw.ac.at/fileadmin/oeaw/institutstemplate/igf/img/IGF_Logo.png" style="height:60px; float: left; margin-right: 10px;"></a>from the <a href="https://www.oeaw.ac.at/en/" target="_blank">Austrian Academy Of Sciences</a> in Innsbruck. <a href="https://www.oeaw.ac.at/en/" target="_blank"><img src="https://www.oeaw.ac.at/typo3conf/ext/oeaw_redesign/Resources/Public/Icons/logo-lang-en.png" style="height:60px; float: right; margin-left: 10px;"></a> Special thanks to Dr. Raphaël Nussbaumer, who was responsible for designing this website, and Pauline Ahumada for the animated logo.</p>
+</article>
+<footer>
+  <a href="privacyPolicy.html">Privacy policy</a>
+  <a href="https://www.open-geocomputing.org/OpenEarthEngineLibrary/">Open Earth Engine Library</a>
+  <a href="https://github.com/open-geocomputing/OEEex/issues">Report an issue</a>
+</footer>
+</main></div>
+</body></html>

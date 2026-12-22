@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-0PQFJ14N61"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+
+		gtag('config', 'G-0PQFJ14N61',{ 'anonymize_ip': true });
+	</script>
+	<meta charset="UTF-8">
+	<title>PlanetLab imagery (deprecated) | OEEex Docs</title>
+<link rel="canonical" href="https://www.open-geocomputing.org/OEEex/planetlab.html">
+<meta name="description" content="Read about the retired PlanetLab image management integration and why it was disabled.">
+<meta property="og:title" content="PlanetLab imagery (deprecated) | OEEex Docs">
+<meta property="og:description" content="Read about the retired PlanetLab image management integration and why it was disabled.">
+<meta property="og:url" content="https://www.open-geocomputing.org/OEEex/planetlab.html">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "PlanetLab imagery (deprecated) | OEEex Docs", "description": "Read about the retired PlanetLab image management integration and why it was disabled.", "url": "https://www.open-geocomputing.org/OEEex/planetlab.html", "inLanguage": "en"}</script>
+	<link rel="apple-touch-icon" sizes="57x57" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="60x60" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-60x60.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-76x76.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-114x114.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-144x144.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="/OpenEarthEngineLibrary/favicon_oeel/apple-icon-180x180.png">
+	<link rel="icon" type="image/png" sizes="192x192"  href="/OpenEarthEngineLibrary/favicon_oeel/android-icon-192x192.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/OpenEarthEngineLibrary/favicon_oeel/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="96x96" href="/OpenEarthEngineLibrary/favicon_oeel/favicon-96x96.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/OpenEarthEngineLibrary/favicon_oeel/favicon-16x16.png">
+	<link rel="manifest" href="/OpenEarthEngineLibrary/favicon_oeel/manifest.json">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-TileImage" content="/OpenEarthEngineLibrary/favicon_oeel/ms-icon-144x144.png">
+	<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="doc.css">
+<script defer src="doc.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="compact"><div>
+<a class="brand" href="index.html"><img src="./logo_white.svg" alt="OEEex home"></a>
+<div class="title">Open Earth Engine Extension (OEEex)
+<span>Tools for the Google Earth Engine Code Editor in Chrome and Firefox</span></div>
+<a class="github" href="https://github.com/open-geocomputing/OEEex"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1a11 11 0 0 0-3.5 21.4c.55.1.75-.25.75-.53v-2.1c-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.12a10.5 10.5 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.51.23 2.63.11 2.91.7.77 1.13 1.75 1.13 2.95 0 4.23-2.57 5.16-5.02 5.44.4.34.75 1.01.75 2.04v3.05c0 .29.2.64.76.53A11 11 0 0 0 12 1"/></svg>GitHub</a>
+</div></header>
+<div class="layout">
+<aside>
+<button id="menu" aria-expanded="false" aria-controls="navigation">☰ &nbsp; Browse and search</button>
+<nav id="navigation" aria-label="Documentation">
+<a class="section" data-id="homePage" data-title="Open Earth Engine Extension (OEEex)" href="index.html"><svg viewBox="0 0 24 24"><path d="M5 3h15v18H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm-2 16q0-2 2-2h15M8 8h7M8 12h5"/></svg>Documentation</a>
+<div class="tree">
+<label hidden id="searchBox"><input id="search" type="search" placeholder="Search features…" aria-label="Search features"><kbd>/</kbd></label>
+<div role="status"></div>
+<details><summary>Code editor<small>8</small></summary>
+  <a data-id="shortcuts" data-title="Earth Engine keyboard shortcuts" href="keyboard-shortcuts.html">Shortcuts</a>
+  <a data-id="EditorFont" data-title="Earth Engine editor fonts" href="editor-font.html">Editor font</a>
+  <a data-id="NightMode" data-title="Earth Engine dark mode" href="night-mode.html">Night mode</a>
+  <a data-id="jsonCopy" data-title="Copy JSON from Earth Engine" href="copy-json.html">Copy JSON</a>
+  <a data-id="ErrorConsoleHeader" data-title="Earth Engine console error alerts" href="console-errors.html">Error in console header</a>
+  <a data-id="OpenScriptInNewTab" data-title="Open scripts in new tabs" href="open-script.html">Open script in new tab</a>
+  <a data-id="externalDocLink" data-title="Earth Engine documentation links" href="documentation-links.html">External documentation</a>
+  <a data-id="InsertFunctionSignature" data-title="Insert function signatures" href="function-signatures.html">Insert function signature</a>
+</details>
+<details><summary>Coding tools<small>4</small></summary>
+  <a data-id="AI" data-title="AI tools for Google Earth Engine" href="ai.html">AI</a>
+  <a data-id="Plotly" data-title="Plotly charts in Google Earth Engine" href="plotly.html">Plotly</a>
+  <a data-id="Python" data-title="Python in the Earth Engine Code Editor" href="python.html">Python</a>
+  <a data-id="OEEL-Caching" data-title="Open Earth Engine Library caching" href="oeel-caching.html">OEEL caching</a>
+</details>
+<details><summary>Tasks and assets<small>2</small></summary>
+  <a data-id="RunAll" data-title="Run all Earth Engine tasks" href="run-all.html">Run All!</a>
+  <a data-id="ManifestUpload" data-title="Earth Engine manifest uploads" href="manifest-upload.html">Manifest upload</a>
+</details>
+<details open><summary>Legacy features<small>3</small></summary>
+  <a data-id="AutomaticExport" data-title="Automatic export (deprecated)" href="automatic-export.html">Automatic export</a>
+  <a data-id="AssetsAvailability" data-title="Asset availability (disabled)" href="asset-availability.html">Assets availability</a>
+  <a data-id="PlanetLab" data-title="PlanetLab imagery (deprecated)" aria-current="page" href="planetlab.html">PlanetLab image management</a>
+</details>
+</div>
+<a class="section" data-id="About" data-title="About the Open Earth Engine Extension" href="about.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v1"/></svg>About</a>
+</nav></aside>
+<main id="content" tabindex="-1">
+<article id="PlanetLab">
+<h1>PlanetLab Image Management</h1>
+<h2 class="deprecated">Deprecated</h2>
+<p>This feature was disabled due to the complexity of maintenance and the poor upkeep on the Planet side of their EE API, which has been plagued by bugs since the start.</p>
+<h2>Description</h2>
+<p>This feature allows you to search, order, and transfer PlanetLab imagery directly from GEE.</p>
+<h2>How to Use It?</h2>
+<p>To use it, activate the feature in the <a target="_blank" href="chrome-extension://dhkobehdekjgdahfldleahkekjffibhg/option/options.html">extension options page</a>, set up your account (if you log in, the API key will be retrieved automatically for you), set the path to your Planet imagery collection (this is required to remove already-available assets from the results list), and select the API version you want to use.
+	<br>
+	<ul>
+		<li>APIv1 is available to everyone but will not be maintained anymore and may be removed in the future. It requires the data to be transmitted through your computer. A good internet connection is critical, and the computer with the page must remain open. When you search, images that have already been ingested are automatically removed from the result list. To download, select the image and press "Download" or double-click on the image. Once an image is set for download, it will take up to 20 minutes for activation (computation of the image on the Planet side) before the download can start. If you select multiple images, they will all be activated in parallel.
+		</li>
+		<li>
+			APIv2 is available if you have paid quota, but it is unclear who can use it🤔. With APIv2, Planet will manage the ingestion in GEE for you once the order is placed👏. Normally, already ingested data are not displayed in the results, but ordered and not yet ingested data will be displayed. Be careful not to order the same data twice.
+		</li>
+	</ul>
+	Check <a target="_blank" href="https://code.earthengine.google.com/1aecca066392dc64d48aa07f6cfe6f16">this example</a> to get started.
+</p>
+<h2>Advice</h2>
+<p>Once you've finished setting up, start with a single image to make sure everything works as expected before moving on to more downloads.</p>
+<h2>How Was It Implemented?</h2>
+<p>A very long story for a day when I am motivated.</p>
+</article>
+<footer>
+  <a href="privacyPolicy.html">Privacy policy</a>
+  <a href="https://www.open-geocomputing.org/OpenEarthEngineLibrary/">Open Earth Engine Library</a>
+  <a href="https://github.com/open-geocomputing/OEEex/issues">Report an issue</a>
+</footer>
+</main></div>
+</body></html>
