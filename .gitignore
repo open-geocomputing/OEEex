@@ -5,3 +5,4 @@ _metadata
 output/playwright/
 
 __pycache__/
+*.pyc

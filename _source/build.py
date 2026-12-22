@@ -2,6 +2,8 @@
 import json
 import re
 from html import escape
+from html.parser import HTMLParser
+from urllib.parse import urljoin
 from pathlib import Path
 
 SOURCE = Path(__file__).resolve().parent
@@ -48,6 +50,7 @@ def metadata(key):
             ('homePage', 'About', 'PrivacyPolicy') else 'TechArticle',
             'name': title, 'description': description, 'url': url, 'inLanguage': 'en'}
     return f'''<title>{escape(title)}</title>
+<link rel="alternate" type="text/plain" href="llms.txt" title="OEEex documentation index">
 <link rel="canonical" href="{url}">
 <meta name="description" content="{escape(description)}">
 <meta property="og:title" content="{escape(title)}">
@@ -88,3 +91,72 @@ urls = ''.join(f'  <url><loc>{canonical(key)}</loc></url>\n' for key in pages)
 (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                   + urls + '</urlset>\n')
+
+
+class GuideText(HTMLParser):
+    """Render guide content as Markdown without the shared page chrome."""
+
+    def __init__(self):
+        super().__init__()
+        self.lines = []
+        self.line = ''
+        self.href = ''
+
+    def flush(self):
+        text = ' '.join(self.line.split()).replace('[ ', '[').replace(' ](', '](')
+        if text:
+            self.lines.append(text)
+        self.line = ''
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ('p', 'br', 'div', 'li', 'h1', 'h2'):
+            self.flush()
+            self.line = {'li': '- ', 'h1': '## ', 'h2': '### '}.get(tag, '')
+        elif tag == 'code':
+            self.line += '`'
+        elif tag == 'a':
+            href = dict(attrs).get('href', '')
+            self.href = canonical(href[1:]) if href.startswith('#') else urljoin(BASE, href)
+            self.line += '['
+
+    def handle_endtag(self, tag):
+        if tag in ('p', 'div', 'li', 'h1', 'h2'):
+            self.flush()
+        elif tag == 'code':
+            self.line += '`'
+        elif tag == 'a':
+            if self.line.endswith('['):  # Decorative image link
+                self.line = self.line[:-1]
+            else:
+                self.line += f']({self.href})'
+
+    def handle_data(self, data):
+        self.line += data
+
+
+intro = ('# Open Earth Engine Extension (OEEex)\n\n'
+         '> Browser extension for the Google Earth Engine Code Editor in Chrome and Firefox.')
+index = [intro, '\n## Guides', '']
+full = [intro]
+records = {}
+policy = (SOURCE / 'privacy.html').read_text()
+articles['PrivacyPolicy'] = policy[policy.index('<h1>'):policy.index('</main>')]
+for key, (_, title, description) in pages.items():
+    parser = GuideText()
+    parser.feed(articles[key])
+    parser.close()
+    parser.flush()
+    heading, *body = parser.lines
+    assert heading.startswith('## ') and body
+    text = '\n\n'.join(body)
+    url = canonical(key)
+    records[key] = dict(title=title, description=description, url=url, content=text)
+    full.append(f'{heading}\n\n{url}\n\n{text}')
+    index.append(f'- [{title}]({url}) — {description}')
+
+index.extend(['\n## Resources', f'- [Full documentation]({BASE}llms-full.txt)',
+              f'- [JSON reference]({BASE}doc.json)', f'- [Sitemap]({BASE}sitemap.xml)'])
+for name in ('llms.txt', 'llm.txt'):
+    (ROOT / name).write_text('\n'.join(index) + '\n')
+(ROOT / 'llms-full.txt').write_text('\n\n'.join(full) + '\n')
+(ROOT / 'doc.json').write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n')
