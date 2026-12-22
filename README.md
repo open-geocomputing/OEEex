@@ -14,4 +14,4 @@ Before publishing, check search with the slash key, browser history, narrow scre
 
 ## Machine-readable documentation
 
-The same build regenerates the Markdown guide index in `llms.txt` and its identical alias `llm.txt`, the complete Markdown reference in `llms-full.txt`, and `doc.json`. The JSON object uses stable article IDs as keys and includes each title, description, canonical URL and Markdown body. Commit these files with the HTML after editing a guide.
+The same build regenerates the Markdown guide index in `llms.txt`, the complete Markdown reference in `llms-full.txt`, and `doc.json`. The JSON object uses stable article IDs as keys and includes each title, description, canonical URL and Markdown body. Commit these files with the HTML after editing a guide.

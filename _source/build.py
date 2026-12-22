@@ -156,7 +156,6 @@ for key, (_, title, description) in pages.items():
 
 index.extend(['\n## Resources', f'- [Full documentation]({BASE}llms-full.txt)',
               f'- [JSON reference]({BASE}doc.json)', f'- [Sitemap]({BASE}sitemap.xml)'])
-for name in ('llms.txt', 'llm.txt'):
-    (ROOT / name).write_text('\n'.join(index) + '\n')
+(ROOT / 'llms.txt').write_text('\n'.join(index) + '\n')
 (ROOT / 'llms-full.txt').write_text('\n\n'.join(full) + '\n')
 (ROOT / 'doc.json').write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n')
