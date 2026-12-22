@@ -35,13 +35,13 @@ header>div{grid-template-columns:24% 1fr auto;align-items:end;padding:44px 0}
 .actions,.stores{display:grid;gap:8px}
 .actions{align-self:center}
 .actions a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border-radius:5px;font-weight:600}
-.stores a{background:white;color:#41389e}
+.stores a{gap:9px;background:white;color:#41389e}
 .stores a:hover{background:#efedff;text-decoration:none}
 .github{background:#007568}
 .github:hover,.section:hover{filter:brightness(.92);text-decoration:none}
 .github svg{width:1.15em}
 .compact>div{padding:18px 0;align-items:center}
-.compact img{height:82px}
+.compact .brand img{height:82px}
 .compact .title{font-size:25px}
 .compact .title span{font-size:16px}
 .layout{margin:44px auto;align-items:start}
@@ -88,7 +88,7 @@ footer{display:flex;flex-wrap:wrap;gap:18px;margin-top:40px;padding-top:18px;fon
 }
 @media(max-width:800px){
   header>div,.compact>div{grid-template-columns:1fr auto;width:92%;padding:20px 0;gap:12px}
-  .brand img,.compact img{height:72px;margin:0}
+  .brand img,.compact .brand img{height:72px;margin:0}
   .title,.compact .title{grid-column:1/-1;grid-row:2;font-size:22px}
   .title span,.compact .title span{font-size:15px}
   .layout{display:block;margin:16px auto;width:94%}

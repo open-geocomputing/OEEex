@@ -17,3 +17,5 @@ Before publishing, check search with the slash key, browser history, narrow scre
 The same build regenerates the Markdown guide index in `llms.txt`, the complete Markdown reference in `llms-full.txt`, and `doc.json`. The JSON object uses stable article IDs as keys and includes each title, description, canonical URL and Markdown body. Commit these files with the HTML after editing a guide.
 
 The shared header in `_source/docs.html` places the Chrome and Firefox install buttons above GitHub. The build also includes the installation links in the text and JSON guides.
+
+The Chrome and Firefox button icons come from [Font Awesome Free 6.7.2](https://fontawesome.com/) by Fonticons, Inc. under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their fill matches the button text.
