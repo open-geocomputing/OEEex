@@ -143,7 +143,12 @@ policy = (SOURCE / 'privacy.html').read_text()
 articles['PrivacyPolicy'] = policy[policy.index('<h1>'):policy.index('</main>')]
 for key, (_, title, description) in pages.items():
     parser = GuideText()
-    parser.feed(articles[key])
+    body_html = articles[key]
+    if key == 'homePage':
+        # Include the header installation links in the standalone text guide.
+        stores = re.search(r'<div class="stores">.*?</div>', header, re.S)[0]
+        body_html = body_html.replace('</p>', '</p>' + stores, 1)
+    parser.feed(body_html)
     parser.close()
     parser.flush()
     heading, *body = parser.lines

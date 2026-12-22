@@ -6,3 +6,4 @@ output/playwright/
 
 __pycache__/
 *.py[cod]
+output/header-checks/

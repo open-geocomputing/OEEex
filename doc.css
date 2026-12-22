@@ -32,7 +32,12 @@ header>div{grid-template-columns:24% 1fr auto;align-items:end;padding:44px 0}
 .title{font-size:clamp(24px,2.4vw,32px);font-weight:600;line-height:1.2}
 .title span{display:block;font-size:clamp(16px,1.6vw,20px);font-weight:400;margin-top:8px}
 .github,.section{display:flex;align-items:center;gap:12px;color:white;border-radius:4px}
-.github{background:#008f80;padding:11px 22px;font-size:23px}
+.actions,.stores{display:grid;gap:8px}
+.actions{align-self:center}
+.actions a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border-radius:5px;font-weight:600}
+.stores a{background:white;color:#41389e}
+.stores a:hover{background:#efedff;text-decoration:none}
+.github{background:#007568}
 .github:hover,.section:hover{filter:brightness(.92);text-decoration:none}
 .github svg{width:1.15em}
 .compact>div{padding:18px 0;align-items:center}
@@ -75,7 +80,7 @@ footer{display:flex;flex-wrap:wrap;gap:18px;margin-top:40px;padding-top:18px;fon
 @media(max-width:1050px){
   header>div,.layout{width:95%;gap:16px;grid-template-columns:230px minmax(0,1fr)}
   header>div{grid-template-columns:230px 1fr auto;align-items:center}
-  .github{font-size:18px;padding:10px 14px}
+  .actions a{padding:7px 14px;font-size:15px}
   .section{font-size:17px}
   summary{font-size:16px}
   aside{padding-right:0}
@@ -96,9 +101,6 @@ footer{display:flex;flex-wrap:wrap;gap:18px;margin-top:40px;padding-top:18px;fon
   pre,code{font-size:14px}
   pre{padding:14px 12px}
 }
-.stores{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
-.stores a{padding:10px 18px;background:var(--primary);color:white;border-radius:4px;font-weight:600}
-.stores a:hover{background:#304db5;text-decoration:none}
 article{display:flow-root}
 article+article{margin-top:36px}
 .js article{margin:0}
