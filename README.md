@@ -4,7 +4,7 @@ This branch serves the [extension documentation](https://www.open-geocomputing.o
 
 ## Edit and rebuild
 
-1. Edit articles and navigation in `_source/docs.html` or the standalone policy in `_source/privacy.html`. Keep article IDs stable for old bookmarks.
+1. Edit articles and navigation in `_source/docs.html` or the standalone policy in `_source/privacy.html`. List feature links from shortest to longest by label. Keep article IDs stable for old bookmarks.
 2. Maintain page filenames, titles and descriptions in `_source/build.py`.
 3. Run `python3 _source/build.py` from the repository root and commit the generated HTML and `sitemap.xml` with the sources. The generator uses the Python standard library.
 

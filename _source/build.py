@@ -83,8 +83,6 @@ for key in pages:
 
         html = re.sub(r'(?P<prefix><a[^>]*) href="#(?P<target>[^"]+)"',
                       lambda m: link(m) if m['target'] != 'content' else m[0], html)
-        html = re.sub(r'<details>.*?</details>', lambda m: m[0].replace('<details>', '<details open>')
-                      if 'aria-current' in m[0] else m[0], html, flags=re.S)
     (ROOT / filename(key)).write_text(html.replace('<!-- metadata -->', metadata(key)))
 
 urls = ''.join(f'  <url><loc>{canonical(key)}</loc></url>\n' for key in pages)

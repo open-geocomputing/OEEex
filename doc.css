@@ -18,7 +18,7 @@ body{margin:0}
 a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline}
 button,input{font:inherit}
-button,summary{cursor:pointer}
+button{cursor:pointer}
 :focus-visible{outline:3px solid #e89519;outline-offset:3px}
 .skip{position:absolute;top:-80px;background:var(--panel);padding:10px;z-index:5}
 .skip:focus{top:0}
@@ -55,14 +55,9 @@ aside{position:sticky;top:12px;max-height:calc(100dvh - 24px);overflow:auto;scro
 input{width:100%;padding:8px 32px 8px 12px;border:1px solid var(--line);border-radius:4px;background:var(--panel);color:var(--text)}
 kbd{position:absolute;right:10px;top:8px;border:1px solid var(--line);border-radius:4px;padding:0 6px;color:var(--muted);pointer-events:none}
 input:not(:placeholder-shown)+kbd{display:none}
-summary,.tree a{padding:5px 8px;border-radius:4px;color:var(--text);overflow-wrap:anywhere}
-summary{display:flex;align-items:center;gap:9px;list-style:none;font-size:18px}
-summary::-webkit-details-marker{display:none}
-summary:before{content:"";border:5px solid transparent;border-left:7px solid currentColor;border-right:0}
-details[open]>summary:before{transform:rotate(90deg)}
-small{color:var(--muted);font-weight:400;font-size:13px;margin-left:auto}
-.tree a{display:block;margin:4px 0 4px 20px;font-size:15px;background:var(--panel)}
-summary:hover,.tree a:hover{background:var(--hover);text-decoration:none}
+.tree a{display:block;padding:4px 8px;border-radius:4px;color:var(--text);overflow-wrap:anywhere}
+.tree a[data-id="AutomaticExport"],.tree a[data-id="AssetsAvailability"],.tree a[data-id="PlanetLab"]{text-decoration:line-through}
+.tree a:hover{background:var(--hover)}
 .tree [aria-current]{background:#3e56c4;color:white}
 
 main{padding:22px 24px;min-width:0;background:var(--panel);border-radius:6px;box-shadow:0 2px 6px #0003;overflow-wrap:anywhere;font-size:18px}
@@ -82,7 +77,6 @@ footer{display:flex;flex-wrap:wrap;gap:18px;margin-top:40px;padding-top:18px;fon
   header>div{grid-template-columns:230px 1fr auto;align-items:center}
   .actions a{padding:7px 14px;font-size:15px}
   .section{font-size:17px}
-  summary{font-size:16px}
   aside{padding-right:0}
   main{font-size:17px}
 }

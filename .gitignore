@@ -7,4 +7,5 @@ output/playwright/
 __pycache__/
 *.py[cod]
 output/header-checks/
+output/navigation-checks/
 *.svg.bak
